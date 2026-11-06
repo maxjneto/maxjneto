@@ -19,3 +19,9 @@ Always building something on the side. Right now:
 
 - **[temporal-adk-agents](https://github.com/maxjneto/temporal-adk-agents)**
   An architecture for building agents on Temporal.io with the new ADK integration.
+
+### 🔧 Open Source
+
+- **[PostHog](https://github.com/PostHog/posthog)**: AI Observability
+  - [Fix span highlighting when deep-linking LLM traces](https://github.com/PostHog/posthog/pull/69090): sidebar compared the URL's span ID against the internal event UUID; added a selector that resolves the canonical ID, with unit tests.
+  - [Restore notable properties table on OpenAI install docs](https://github.com/PostHog/posthog.com/pull/17200): the page announced a properties table that never rendered; wired up the missing snippet to match the other provider pages.
