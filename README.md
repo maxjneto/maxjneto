@@ -7,5 +7,15 @@ When I work on a product, I genuinely want to understand it: what problem it sol
 This makes me ask a lot of questions and I think that it helps me to be a better engineer.
 
 Always building something on the side. Right now:
-- **DocForge [[Live Demo]](https://doc-forge.dev) | [[repo]](https://github.com/maxjneto/doc-forge)** -> an AI-powered document generation platform with durable workflows, real-time state tracking, and a full-stack architecture (React, FastAPI, Supabase). 
-- **[temporal-adk-agents](https://github.com/maxjneto/temporal-adk-agents)** -> an architecture for building agents on Temporal.io with the new ADK integration.
+
+- **DocForge** · [Live](https://doc-forge.dev) · [Platform](https://github.com/maxjneto/doc-forge) · [Layout library](https://github.com/maxjneto/docforge-layout)
+  An agent-friendly document format and the platform around it, built and deployed end to end: an open-source TypeScript layout library, a visual editor, and an MCP server with 40+ tools where people and AI agents create, review, and publish documents together.
+
+- **CopaSim** · [Play](https://copasim.com)
+  A persistent multiplayer football management game with a deterministic simulation running a world of 662 clubs and 23,279 players in the host's browser, fed by a 26-stage Python data pipeline.
+
+- **Webrolê** · [Play](https://webrole.copasim.com)
+  An online party-game platform I designed and built solo: 13 minigames, rooms of up to 20 players, peer-to-peer voice and video over WebRTC, real-time sync over WebSockets, and a Discord Activity integration.
+
+- **[temporal-adk-agents](https://github.com/maxjneto/temporal-adk-agents)**
+  An architecture for building agents on Temporal.io with the new ADK integration.
